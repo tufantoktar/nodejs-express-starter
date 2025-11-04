@@ -1,0 +1,33 @@
+{
+  "name": "nodejs-express-starter",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js Express starter with REST API, Jest tests, ESLint, Prettier, Docker and GitHub Actions.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": ["node", "express", "starter", "api", "jest", "eslint", "prettier"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "joi": "^17.13.3",
+    "pino": "^9.3.2",
+    "pino-http": "^10.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "eslint": "^9.11.1",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.31.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "prettier": "^3.3.3"
+  }
+}
