@@ -8,4 +8,5 @@ const port = process.env.PORT || 3000;
 
 app.listen(port, () => {
   logger.info({ port }, "HTTP server listening");
+  logger.info({ port }, "......");
 });
